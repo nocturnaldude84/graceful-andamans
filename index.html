@@ -33,7 +33,10 @@ img{display:block;max-width:100%}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,44,56,.85) 0%,rgba(8,58,72,.68) 55%,rgba(11,71,86,.4) 100%)}
 .hero .wrap{position:relative;z-index:2}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.logo{font:700 1.15rem var(--head);letter-spacing:.01em;text-decoration:none}
+.logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.mark{width:2.8rem;height:2.8rem;flex:none}
+.name{display:block;font:700 clamp(1.45rem,4.2vw,2.1rem)/1 var(--head);letter-spacing:-.01em}
+.sub{display:block;font-size:.88rem;color:#CDEBE6;margin-top:.3rem}
 .nav a.call{font-weight:600;text-decoration:none;border-bottom:2px solid var(--sun);padding-bottom:2px}
 .hero-body{padding:clamp(4rem,12vw,8rem) 0 clamp(7rem,16vw,11rem);max-width:46rem}
 .badge{display:inline-block;background:var(--sun);color:var(--onsun);font-weight:600;font-size:.95rem;padding:.3rem .8rem;border-radius:999px;margin:0 0 1.25rem}
@@ -121,7 +124,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
   <img class="hero-img" src="assets/pool.jpg" alt="Resort pool overlooking the sea, framed by palm trees">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
-      <a class="logo" href="#top">Graceful Andamans</a>
+      <a class="logo" href="#top" aria-label="Graceful Andamans, home">
+  <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+    <circle cx="20" cy="20" r="20" fill="#F0A23B"/>
+    <path d="M8 18 C12 12 16 12 20 18 C24 24 28 24 32 18" fill="none" stroke="#2A1A00" stroke-width="3" stroke-linecap="round"/>
+    <path d="M8 27 C12 21 16 21 20 27 C24 33 28 33 32 27" fill="none" stroke="#2A1A00" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <span>
+    <span class="name">Graceful Andamans</span>
+    <span class="sub">Travel agency, Port Blair</span>
+  </span>
+</a>
       <a class="call" href="tel:+918220020410">+91 82200 20410</a>
     </nav>
     <div class="hero-body" id="top">
