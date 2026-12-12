@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graceful Andamans | Budget trips from Port Blair</title>
+<meta name="claude:search" content="One-page website for Graceful Andamans, a pre-launch travel agency in Port Blair that plans budget friendly Andaman trips. Covers hotels, ferries, a Port Blair tour and Havelock and Neil Island. Photo led sea-colored landing page with a trip enquiry form that sends details to WhatsApp.">
+<meta name="description" content="Graceful Andamans plans Andaman trips around your budget: hotels, ferries and island days across Port Blair, Havelock and Neil Island. Opening soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7F5;--ink:#10303A;--muted:#46636C;--line:#C6D6D2;--deep:#0B4756;--lagoon:#4FB3AA;--sun:#F0A23B;--surface:#FFFFFF;--onsun:#2A1A00;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0C1D22;--ink:#E6F0EE;--muted:#9DB6B8;--line:#24404A;--deep:#0A3A47;--surface:#12292F;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0C1D22;--ink:#E6F0EE;--muted:#9DB6B8;--line:#24404A;--deep:#0A3A47;--surface:#12292F;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+
+.hero{position:relative;overflow:hidden;color:#F2FBF9;background:#0B4756;padding:1.5rem 0 0}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,44,56,.85) 0%,rgba(8,58,72,.68) 55%,rgba(11,71,86,.4) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{font:700 1.15rem var(--head);letter-spacing:.01em;text-decoration:none}
+.nav a.call{font-weight:600;text-decoration:none;border-bottom:2px solid var(--sun);padding-bottom:2px}
+.hero-body{padding:clamp(4rem,12vw,8rem) 0 clamp(7rem,16vw,11rem);max-width:46rem}
+.badge{display:inline-block;background:var(--sun);color:var(--onsun);font-weight:600;font-size:.95rem;padding:.3rem .8rem;border-radius:999px;margin:0 0 1.25rem}
+h1{font:700 clamp(2.8rem,8.5vw,6rem)/1 var(--head);letter-spacing:-.02em;margin:0 0 1.4rem}
+.lead{font-size:clamp(1.1rem,2.4vw,1.35rem);max-width:34rem;margin:0 0 2rem;color:#E4F5F2}
+.btn{display:inline-block;font:600 1.05rem var(--body);background:var(--sun);color:var(--onsun);padding:.85rem 1.5rem;border:0;border-radius:8px;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.waves{position:absolute;z-index:2;left:0;bottom:-1px;width:100%;height:clamp(70px,12vw,130px);overflow:hidden;pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%;fill:var(--bg);animation:drift 26s linear infinite}
+.waves svg.back{opacity:.35;animation-duration:40s;animation-direction:reverse;height:115%}
+@keyframes drift{to{transform:translateX(-50%)}}
+
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+h2{font:700 clamp(1.9rem,4.5vw,2.8rem)/1.1 var(--head);letter-spacing:-.01em;margin:0 0 1rem}
+.intro{color:var(--muted);max-width:36rem;margin:0 0 2.5rem}
+
+.why .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.why p{margin:0 0 1.1rem;max-width:34rem}
+.why img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.points{list-style:none;margin:1.6rem 0 0;padding:0;border-top:1px solid var(--line)}
+.points li{padding:.85rem 0;border-bottom:1px solid var(--line);font-weight:500}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--lagoon);padding-top:1rem}
+.steps li::before{content:counter(s);display:block;font:700 2rem/1 var(--head);color:var(--deep);margin-bottom:.5rem}
+:root[data-theme="dark"] .steps li::before{color:var(--lagoon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .steps li::before{color:var(--lagoon)}}
+.steps h3{font:700 1.2rem/1.25 var(--head);margin:0 0 .4rem}
+.steps p{margin:0;color:var(--muted);font-size:1rem}
+
+.rows{border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:.5rem 3rem;padding:1.6rem 0;border-top:1px solid var(--line)}
+.row h3{font:700 1.45rem/1.2 var(--head);margin:0}
+.row p{margin:0;color:var(--muted);max-width:34rem}
+
+.gal{display:grid;grid-template-columns:1.5fr 1fr;gap:1.5rem;align-items:end}
+.gal figure{margin:0}
+.gal img{width:100%;object-fit:cover;border-radius:10px}
+.gal .a img{aspect-ratio:16/10}
+.gal .b img{aspect-ratio:4/5}
+.gal figcaption{margin-top:.7rem;color:var(--muted);font-size:.98rem;max-width:26rem}
+
+.soon{background:var(--deep);color:#EAF6F3}
+.soon .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:3rem;align-items:start}
+.soon p{color:#C5E3DE;max-width:30rem}
+form{background:var(--surface);color:var(--ink);border-radius:12px;padding:1.6rem;display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:400 1rem var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.7rem .8rem;width:100%}
+textarea{min-height:5rem;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form .btn{width:100%}
+.note{font-size:.9rem;color:var(--muted);margin:0}
+.soon form .note{color:var(--muted)}
+
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
+
+@media (max-width:860px){
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .row,.soon .grid,.why .grid,.gal{grid-template-columns:1fr}
+  .soon .grid{gap:2rem}
+  .two{grid-template-columns:1fr}
+  .gal .b{max-width:20rem}
+}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  .waves svg{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-img" src="assets/pool.jpg" alt="Resort pool overlooking the sea, framed by palm trees">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#top">Graceful Andamans</a>
+      <a class="call" href="tel:+918220020410">+91 82200 20410</a>
+    </nav>
+    <div class="hero-body" id="top">
+      <p class="badge">Opening in the coming months</p>
+      <h1>The Andamans, planned around your budget.</h1>
+      <p class="lead">Graceful Andamans is a new Port Blair travel agency for people who want a great island trip without a big bill. Stays, ferries and days out, sorted for you.</p>
+      <a class="btn" href="#plan">Get a budget plan</a>
+    </div>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg class="back" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 60 C120 20 240 20 360 60 C480 100 600 100 720 60 C840 20 960 20 1080 60 C1200 100 1320 100 1440 60 L1440 120 L0 120Z"/></svg>
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 80 C100 55 200 55 360 85 C520 115 620 105 720 80 C820 55 920 55 1080 85 C1240 115 1340 105 1440 80 L1440 120 L0 120Z"/></svg>
+  </div>
+</header>
+
+<main>
+  <section class="why" id="why">
+    <div class="wrap grid">
+      <div>
+        <h2>A good trip should not need a big budget</h2>
+        <p>Most Andaman packages are priced for people who do not mind paying more. We are building Graceful Andamans for everyone else: students, young families, couples saving up for years, friends splitting the cost.</p>
+        <p>We are based in Port Blair, so we know which ferry saves you a night, which stay is clean and simple without the resort price, and which beaches are a pleasure to sit on and cost nothing. You tell us what you can spend. We plan the best trip that fits inside it.</p>
+        <p>No padding, no surprise extras, and a clear quote before you pay anything.</p>
+        <ul class="points">
+          <li>Every plan starts from your budget, not ours</li>
+          <li>Ferries and stays timed together, so you never pay for an idle night</li>
+          <li>One local person on WhatsApp from your first message to your last day</li>
+        </ul>
+      </div>
+      <img src="assets/beach-seats.jpg" alt="Wicker seats and parasols on a white sand beach under shady trees" loading="lazy">
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="intro">Simple, and all of it on WhatsApp.</p>
+      <ol class="steps">
+        <li><h3>Tell us your budget</h3><p>Share your dates, how many of you are travelling and what you can spend.</p></li>
+        <li><h3>Get a plan and a quote</h3><p>We send a day by day plan with every cost listed, so you can compare.</p></li>
+        <li><h3>Confirm and we book</h3><p>Once you are happy, we book your stays and ferry seats.</p></li>
+        <li><h3>Travel with us on call</h3><p>If a ferry shifts or plans change, you message us and we sort it out.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we will take care of</h2>
+      <p class="intro">Four things, done properly, by people who live in Port Blair.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Hotels</h3>
+          <p>Stays in Port Blair, Havelock and Neil Island that suit your budget, from simple beach huts to comfortable resorts when you want to treat yourself.</p>
+        </div>
+        <div class="row">
+          <h3>Ferries</h3>
+          <p>Seats booked on the Port Blair, Havelock and Neil routes, with timings that fit your check-ins and keep your plans tight.</p>
+        </div>
+        <div class="row">
+          <h3>Port Blair tour</h3>
+          <p>A day around the capital: Cellular Jail, the sea-side stops, the markets and the local food, at an easy pace.</p>
+        </div>
+        <div class="row">
+          <h3>Havelock and Neil Island</h3>
+          <p>Beach days, snorkeling and quiet corners of both islands, planned as one smooth trip or as separate stays.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Where a small budget goes far</h2>
+      <p class="intro">The best parts of the islands are not the expensive parts.</p>
+      <div class="gal">
+        <figure class="a">
+          <img src="assets/boats.jpg" alt="Two wooden boats resting on a shaded beach with palms and surf behind" loading="lazy">
+          <figcaption>Quiet beaches, local boats and an afternoon with nowhere to be.</figcaption>
+        </figure>
+        <figure class="b">
+          <img src="assets/sunset-tent.jpg" alt="A decorated beach tent with a table and lanterns at sunset" loading="lazy">
+          <figcaption>Save a little for one special evening. We will help you fit it in.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="soon" id="plan">
+    <div class="wrap grid">
+      <div>
+        <h2>We are not open yet, but you can write to us now</h2>
+        <p>Share your dates and your budget. The message goes straight to our WhatsApp, and we will reply personally once bookings open.</p>
+      </div>
+      <form id="lead" novalidate>
+        <label>Your name
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <div class="two">
+          <label>Travel month
+            <input type="text" name="when" placeholder="For example, February">
+          </label>
+          <label>Number of travelers
+            <input type="number" name="people" min="1" max="50" inputmode="numeric">
+          </label>
+        </div>
+        <label>Budget per person
+          <input type="text" name="budget" placeholder="For example, ₹15,000">
+        </label>
+        <label>What do you need?
+          <select name="need">
+            <option>A full trip plan</option>
+            <option>Hotels</option>
+            <option>Ferry tickets</option>
+            <option>Port Blair tour</option>
+            <option>Havelock and Neil Island</option>
+          </select>
+        </label>
+        <label>Anything else we should know
+          <textarea name="notes"></textarea>
+        </label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p class="note" id="msg" role="status">This opens WhatsApp with your details filled in.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Graceful Andamans, Port Blair, Andaman and Nicobar Islands</span>
+    <a href="tel:+918220020410">+91 82200 20410</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('lead'),m=document.getElementById('msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f),name=(d.get('name')||'').trim();
+    if(!name){m.textContent='Please add your name so we know who to reply to.';f.elements.name.focus();return}
+    var t='Hello Graceful Andamans, I would like a budget trip plan.\n'
+      +'Name: '+name+'\n'
+      +'Travel month: '+((d.get('when')||'').trim()||'Not decided')+'\n'
+      +'Travelers: '+((d.get('people')||'').toString().trim()||'Not decided')+'\n'
+      +'Budget per person: '+((d.get('budget')||'').trim()||'Not decided')+'\n'
+      +'Looking for: '+d.get('need')
+      +((d.get('notes')||'').trim()?'\nNotes: '+d.get('notes').trim():'');
+    m.textContent='Opening WhatsApp…';
+    window.open('https://wa.me/918220020410?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
