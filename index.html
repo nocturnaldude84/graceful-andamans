@@ -88,6 +88,14 @@ form .btn{width:100%}
 .note{font-size:.9rem;color:var(--muted);margin:0}
 .soon form .note{color:var(--muted)}
 
+.about{margin-top:clamp(3.5rem,9vw,6rem);padding-left:1.25rem;border-left:4px solid var(--sun);max-width:30rem}
+.about h3{font:700 1.6rem/1.2 var(--head);margin:0 0 1rem;color:#fff}
+.about dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.25rem}
+.about dt{font-weight:600;color:var(--sun)}
+.about dd{margin:0;color:#EAF6F3}
+.about address{font-style:normal}
+@media (max-width:480px){.about dl{grid-template-columns:1fr;gap:.15rem}.about dd{margin-bottom:.8rem}}
+
 footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
 
@@ -158,6 +166,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
         <li><h3>Travel with us on call</h3><p>If a ferry shifts or plans change, you message us and we sort it out.</p></li>
       </ol>
     </div>
+    <div class="about">
+  <h3>About us</h3>
+  <dl>
+    <dt>Founder</dt>
+    <dd>S. Palani Samy</dd>
+    <dt>Address</dt>
+    <dd>
+      <address>Prem Nagar, Port Blair (Sri Vijaya Puram),<br>South Andaman - 744102</address>
+    </dd>
+  </dl>
+</div>
   </section>
 
   <section id="services">
